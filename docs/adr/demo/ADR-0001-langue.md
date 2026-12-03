@@ -1,7 +1,7 @@
 ---
 adr: ADR-0001
 title: Langue de travail
-status: proposed
+status: accepted
 revision: 1
 supersedes: []
 instructions:
@@ -9,7 +9,7 @@ instructions:
   - Restate each idea in that language; do not translate an English sentence word for word.
 traits:
   localization:
-    language:
+    language: french
 ---
 
 # Langue de travail
@@ -24,6 +24,9 @@ l'anglais mot à mot.
 
 Nous recommandons `language: french`. Une équipe qui publie pour un public
 international peut choisir `english`.
+
+Ce dépôt retient `language: french`, valeur adoptée de la recommandation de la
+track : il n'avait encore aucune pratique propre à observer.
 
 ## Consequences
 

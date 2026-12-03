@@ -1,13 +1,13 @@
 ---
 adr: ADR-0003
 title: README
-status: proposed
+status: accepted
 revision: 1
 supersedes: []
 check: test -s README.md
 traits:
   docs:
-    readme:
+    readme: required
 ---
 
 # README
@@ -21,6 +21,9 @@ deviner à quoi il sert.
 
 Nous recommandons `readme: required`. La commande `check` vérifie qu'un
 README non vide existe à la racine.
+
+Ce dépôt retient `readme: required`, valeur adoptée de la recommandation de la
+track : il n'avait encore aucune pratique propre à observer.
 
 ## Consequences
 
