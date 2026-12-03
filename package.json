@@ -1,0 +1,15 @@
+{
+  "name": "repo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "devDependencies": {
+    "@trivoallan/ontrack": "file:../trivoallan-ontrack-0.8.0.tgz",
+    "demo": "file:../ontrack-demo-0.1.0.tgz"
+  }
+}
